@@ -1,0 +1,25 @@
+{
+  "name": "selenium-automation-project",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver automation tests and scripts",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js",
+    "create-merchant": "node scripts/createMerchant.js"
+  },
+  "keywords": [
+    "selenium",
+    "automation",
+    "webdriver"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.15.2"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10"
+  }
+}
+

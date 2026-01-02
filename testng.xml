@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Automation Suite" parallel="tests" thread-count="1">
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+    </listeners>
+    
+    <test name="Merchant Creation Tests">
+        <classes>
+            <class name="com.automation.tests.MerchantCreationTest"/>
+        </classes>
+    </test>
+</suite>
+
